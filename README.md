@@ -28,6 +28,8 @@ Analise_Proj_Sistemas/
 ├── index.html                                           # Landing Page publicada no GitHub Pages
 ├── README.md                                            # Documentação principal do repositório
 ├── LICENSE                                              # Licença do projeto
+├── MVP/                                                 # Apresentação do projeto
+     ├── Pitch ReservaFácil — Sistema de Reserva de Mesas Online.pdf   # Pitch do projeto
 ├── ProjetoAPS/
 │   ├── README.md                                        # Visão geral do projeto APS
 │   └── Documentacao/
